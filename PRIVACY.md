@@ -15,7 +15,9 @@ Filiz, kendi WISECP kurulumunuzun içinde çalışan bir modüldür. Bu sayfa, m
 
 Yalnızca siz bir teklif gönderirseniz o müşteriye, WISECP’nin e-posta ayarlarıyla.
 
-Filiz geliştiriciye veya üçüncü bir tarafa bilgi göndermez. İçinde analiz, izleme, reklam veya uzaktan yüklenen kod yoktur. Yazı tipini de kendi içinden yükler.
+Günde bir kez ve **Şimdi Yenile**’ye basınca, yeni sürüm çıkıp çıkmadığına GitHub’dan bakar. Bu istekte sizinle veya müşterilerinizle ilgili bilgi bulunmaz. GitHub yalnızca sunucunuzun IP adresini görür.
+
+Filiz geliştiriciye bilgi göndermez. İçinde analiz, izleme, reklam veya uzaktan yüklenen kod yoktur. Yazı tipini de kendi içinden yükler.
 
 ## İzinler
 
